@@ -9,3 +9,7 @@ Commands: `/autofish`, `/letmefish` and `/lmf`. Settings are grouped into Fishin
 categories = ["game-mechanics", "utility"]
 homepage = "https://github.com/SkyeSlav/letmefish"
 issues = "https://github.com/SkyeSlav/letmefish/issues"
+
+[[screenshots]]
+path = "page/letmefish-fishing.jpg"
+caption = "Fishing with the bobber in the water"
