@@ -1,3 +1,5 @@
+![LetMeFish banner](banner.png)
+
 # LetMeFish
 
 <p align="center"><img src="logo.png" alt="LetMeFish logo: a fishing rod inside a white loop on a dark background" width="180"></p>
