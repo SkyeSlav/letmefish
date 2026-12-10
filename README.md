@@ -23,7 +23,7 @@ build is the `.smod` below — the `.hmod` is frozen at 1.0.5, see
 [Legacy (.hmod)](#legacy-hmod).
 
 > **Releases:** grab the ready-built file from the [latest release](https://github.com/SkyeSlav/letmefish/releases/latest) — no build needed. 
-`letmefish-1.1.1.smod` is the Sunrise native build (SDK `814d486a`,
+`letmefish-1.1.2.smod` is the Sunrise native build (SDK `814d486a`,
 game 26.3). It loads on Starling 0.9.1, and the bite and reel-in
 were proven there on a live server.
 
@@ -42,11 +42,11 @@ automated fishing, or flag it with an anticheat — using it can get you banned.
 
 ## Install
 
-### Sunrise (`.smod`, 1.1.1)
+### Sunrise (`.smod`, 1.1.2)
 
 Targets Starling; also compatible with Sunrise (Starling's upstream).
 
-Download `letmefish-1.1.1.smod` from the
+Download `letmefish-1.1.2.smod` from the
 [latest release](https://github.com/SkyeSlav/letmefish/releases/latest),
 then install it in the Sunrise launcher: Mods > Installed > Add from
 source > Local `.smod` file. Or copy it into the instance's
@@ -67,7 +67,7 @@ Build it from this repo if you want (needs Rust 1.99+ and the
 `cargo sunrise-mod` tool; the tool fetches the pinned SDK itself):
 
 ```sh
-cd smod && cargo sunrise-mod build   # target/sunrise-mod/letmefish-1.1.1.smod
+cd smod && cargo sunrise-mod build   # target/sunrise-mod/letmefish-1.1.2.smod
 ```
 
 ## Commands
@@ -114,7 +114,7 @@ fishing.
 
 ## Layout
 
-- `smod/`: the 1.1.1 native `.smod` (Rust crate on the Sunrise mod API) — the same engine, with the game-facing code in `src/lib.rs`.
+- `smod/`: the 1.1.2 native `.smod` (Rust crate on the Sunrise mod API) — the same engine, with the game-facing code in `src/lib.rs`.
 - `hmod/`: the frozen 1.0.5 `.hmod` source.
 - `horizon-registry.toml`: name, summary, description, authors and license for the Horizon registry entry.
 
