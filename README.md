@@ -1,9 +1,5 @@
 ![LetMeFish banner](banner.png)
 
-# LetMeFish
-
-<p align="center"><img src="logo.png" alt="LetMeFish logo: a fishing rod inside a white loop on a dark background" width="180"></p>
-
 <p align="center">
   <a href="https://github.com/SkyeSlav/letmefish/releases/latest"><img src="https://img.shields.io/github/v/release/SkyeSlav/letmefish" alt="Latest release"></a>
   <a href="https://github.com/SkyeSlav/letmefish/actions/workflows/release.yml"><img src="https://github.com/SkyeSlav/letmefish/actions/workflows/release.yml/badge.svg" alt="Release build status"></a>
