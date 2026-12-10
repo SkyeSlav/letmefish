@@ -11,7 +11,7 @@
   <a href="https://github.com/SkyeSlav/letmefish/stargazers"><img src="https://img.shields.io/github/stars/SkyeSlav/letmefish" alt="Stars"></a>
   <a href="https://github.com/SkyeSlav/letmefish/releases/latest"><img src="https://img.shields.io/github/downloads/SkyeSlav/letmefish/total" alt="Downloads"></a>
   <a href="https://github.com/SkyeSlav/letmefish"><img src="https://img.shields.io/github/languages/top/SkyeSlav/letmefish" alt="Top language"></a>
-  <a href="https://github.com/starling-client/starling"><img src="https://img.shields.io/badge/Starling-Preview%207-1f1e48" alt="Built for Starling Preview 7"></a>
+  <a href="https://github.com/starling-client/starling"><img src="https://img.shields.io/badge/Starling-0.9.1-1f1e48" alt="Built for Starling 0.9.1"></a>
 </p>
 
 Auto fishing for Starling: you cast first, and the mod reels in on the bite and casts again. Idea inspired by Simple Auto Fishing, Auto Fishing + and 
@@ -24,7 +24,7 @@ build is the `.smod` below — the `.hmod` is frozen at 1.0.5, see
 
 > **Releases:** grab the ready-built file from the [latest release](https://github.com/SkyeSlav/letmefish/releases/latest) — no build needed. 
 `letmefish-1.1.1.smod` is the Sunrise native build (SDK `814d486a`,
-game 26.3). It loads on Starling Preview 7, and the bite and reel-in
+game 26.3). It loads on Starling 0.9.1, and the bite and reel-in
 were proven there on a live server.
 
 - **You cast first** — the mod never casts on its own. Cast by hand and it takes over: reel in on the bite, then cast again after the recast delay (default 17 
