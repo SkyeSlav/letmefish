@@ -1,6 +1,4 @@
-# LetMeFish
-
-<p align="center"><img src="logo.png" alt="LetMeFish logo: a fishing rod inside a white loop on a dark background" width="180"></p>
+![LetMeFish banner](banner.png)
 
 <p align="center">
   <a href="https://github.com/SkyeSlav/letmefish/releases/latest"><img src="https://img.shields.io/github/v/release/SkyeSlav/letmefish" alt="Latest release"></a>
@@ -15,8 +13,6 @@
   <a href="https://github.com/SkyeSlav/letmefish"><img src="https://img.shields.io/github/languages/top/SkyeSlav/letmefish" alt="Top language"></a>
   <a href="https://github.com/starling-client/starling"><img src="https://img.shields.io/badge/Starling-Preview%207-1f1e48" alt="Built for Starling Preview 7"></a>
 </p>
-
-![LetMeFish banner](banner.png)
 
 Auto fishing for Starling: you cast first, and the mod reels in on the bite and casts again. Idea inspired by Simple Auto Fishing, Auto Fishing + and 
 Auto Fisher Pro — a clean-room Rust reimplementation, no code copied.
